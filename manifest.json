@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "KeyFixer — فارسی‌ساز کیبورد",
+  "description": "تبدیل خودکار متن انتخاب‌شده بین چیدمان انگلیسی و فارسی (فقط در فیلدهای قابل تایپ)",
+  "version": "1.2",
+  "permissions": [
+    "contextMenus",
+    "scripting",
+    "activeTab"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "<all_urls>"
+  ]
+}
